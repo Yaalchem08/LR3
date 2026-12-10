@@ -1,4 +1,4 @@
-package ru.itmo.carlson.model;
+package ru.itmo.lab3.model;
 
 /** Малыш замечает маскировку и реагирует на танец. */
 public final class Kid extends Person {

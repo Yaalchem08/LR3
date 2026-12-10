@@ -1,4 +1,4 @@
-package ru.itmo.carlson.scenario;
+package ru.itmo.lab3.scenario;
 
 /** Вспомогательный record с итогами выполнения сценария. */
 public record SceneResult(

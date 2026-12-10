@@ -1,4 +1,4 @@
-package ru.itmo.carlson.model;
+package ru.itmo.lab3.model;
 
 /** Собственное проверяемое исключение неудачного полёта. */
 public class FlightException extends Exception {

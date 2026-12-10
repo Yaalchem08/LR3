@@ -1,6 +1,6 @@
-package ru.itmo.carlson.scenario;
+package ru.itmo.lab3.scenario;
 
-import ru.itmo.carlson.model.*;
+import ru.itmo.lab3.model.*;
 
 import java.util.Objects;
 import java.util.Random;

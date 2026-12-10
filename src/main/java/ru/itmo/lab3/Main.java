@@ -1,7 +1,7 @@
-package ru.itmo.carlson;
+package ru.itmo.lab3;
 
-import ru.itmo.carlson.scenario.SceneResult;
-import ru.itmo.carlson.scenario.SceneScenario;
+import ru.itmo.lab3.scenario.SceneResult;
+import ru.itmo.lab3.scenario.SceneScenario;
 
 import java.util.Random;
 
@@ -42,6 +42,6 @@ public final class Main {
     }
 
     private static void printUsage() {
-        System.err.println("Запуск: java ru.itmo.carlson.Main [--seed ЧИСЛО] [--demo-errors]");
+        System.err.println("Запуск: java ru.itmo.lab3.Main [--seed ЧИСЛО] [--demo-errors]");
     }
 }

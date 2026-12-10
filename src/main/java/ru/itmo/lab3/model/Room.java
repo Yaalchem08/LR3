@@ -1,4 +1,4 @@
-package ru.itmo.carlson.model;
+package ru.itmo.lab3.model;
 
 import java.util.ArrayList;
 import java.util.List;

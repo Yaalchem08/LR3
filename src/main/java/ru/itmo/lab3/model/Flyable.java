@@ -1,4 +1,4 @@
-package ru.itmo.carlson.model;
+package ru.itmo.lab3.model;
 
 /** Способность совершить полёт к потолку */
 public interface Flyable {
